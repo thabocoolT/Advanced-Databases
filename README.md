@@ -1,10 +1,47 @@
+````md
+<div align="center">
+
 # Driver Earnings, Platform Commission & Payout Optimization
 
 **CMPG321 — Advanced Databases | Data Alchemists — Group 36**
 
-This project uses PostgreSQL and SQL analysis to explore driver earnings on Uber and Bolt in South Africa. It examines how platform affiliation and commission, ride category, trip conditions, operating city and estimated fuel costs relate to recorded driver payouts.
+A PostgreSQL research project exploring ride-hailing driver earnings, platform commission, and estimated earnings after fuel across South Africa.
 
-> **DBMS:** PostgreSQL · **Database:** `cmpg321_data_alchemists` · **Scope:** Seven South African cities
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Database-4169E1?logo=postgresql&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-Data%20Analysis-4479A1)
+![Research](https://img.shields.io/badge/Research-RQ1--RQ6-6C5CE7)
+
+</div>
+
+## Project Demo & Visuals
+
+### Database design
+
+![Entity Relationship Diagram](03_ERD/ERD.png)
+
+_Relational database design for the ride-hailing analysis._
+
+### Research analysis
+
+<!-- Save your actual charts in 04_Analysis/images/ and update these paths. -->
+
+![Research question chart](04_Analysis/images/rq1-platform-comparison.png)
+
+_Example: platform comparison. Replace with an actual chart generated from the query results._
+
+![Earnings analysis](04_Analysis/images/rq6-net-hourly-earnings.png)
+
+_Example: estimated earnings after fuel. Use actual project results and clearly state assumptions._
+
+## At a Glance
+
+| Item               | Details                                                      |
+| ------------------ | ------------------------------------------------------------ |
+| Database           | PostgreSQL                                                   |
+| Project focus      | Driver earnings and platform commission                      |
+| Dataset coverage   | Seven South African cities                                   |
+| Research questions | RQ1–RQ6                                                      |
+| Main techniques    | Joins, aggregations, CTEs, calculated measures, SQL analysis |
 
 ## Project overview
 
@@ -18,14 +55,14 @@ Johannesburg · Pretoria · Vanderbijlpark · Cape Town · Durban · Gqeberha ·
 
 ## Research questions
 
-| ID | Focus | Analysis |
-|---|---|---|
-| **RQ1** | Platform differences | Completed-trip counts, average fares, platform commissions and driver payouts by platform affiliation. |
+| ID      | Focus                         | Analysis                                                                                                                 |
+| ------- | ----------------------------- | ------------------------------------------------------------------------------------------------------------------------ |
+| **RQ1** | Platform differences          | Completed-trip counts, average fares, platform commissions and driver payouts by platform affiliation.                   |
 | **RQ2** | Commission and fare retention | How commission rates relate to the share of fare retained by drivers, using total-fare and commissionable-fare measures. |
-| **RQ3** | Ride category | Average and median payouts, payout-to-fare measures, distance and duration across ride categories. |
-| **RQ4** | Trip conditions | Payout patterns across peak/off-peak periods, surge-pricing bands and trip-distance groups. |
-| **RQ5** | City and ride category | Comparisons of driver payouts and trip measures for city-and-category combinations. |
-| **RQ6** | Estimated net hourly earnings | Estimated earnings after fuel using trip data, vehicle-consumption assumptions and monthly fuel-price assumptions. |
+| **RQ3** | Ride category                 | Average and median payouts, payout-to-fare measures, distance and duration across ride categories.                       |
+| **RQ4** | Trip conditions               | Payout patterns across peak/off-peak periods, surge-pricing bands and trip-distance groups.                              |
+| **RQ5** | City and ride category        | Comparisons of driver payouts and trip measures for city-and-category combinations.                                      |
+| **RQ6** | Estimated net hourly earnings | Estimated earnings after fuel using trip data, vehicle-consumption assumptions and monthly fuel-price assumptions.       |
 
 See the relevant SQL file for each question's filters, definitions and calculations.
 
@@ -33,15 +70,15 @@ See the relevant SQL file for each question's filters, definitions and calculati
 
 The database contains seven core tables:
 
-| Table | Purpose |
-|---|---|
-| `sa_drivers` | Driver details, platform affiliation, commission rate, rating and operating city. |
-| `sa_riders` | Rider and account information. |
-| `vehicles` | Vehicle details linked to drivers. |
-| `pricing_surge_zones` | Operating zones and fare-rate information. |
-| `trip_headers` | Trip information, including driver, zone, status, timing and ride category. |
+| Table                 | Purpose                                                                                                |
+| --------------------- | ------------------------------------------------------------------------------------------------------ |
+| `sa_drivers`          | Driver details, platform affiliation, commission rate, rating and operating city.                      |
+| `sa_riders`           | Rider and account information.                                                                         |
+| `vehicles`            | Vehicle details linked to drivers.                                                                     |
+| `pricing_surge_zones` | Operating zones and fare-rate information.                                                             |
+| `trip_headers`        | Trip information, including driver, zone, status, timing and ride category.                            |
 | `trip_fare_breakdown` | Fare components and trip measures such as commission, payout, distance, duration and surge multiplier. |
-| `trip_reviews` | Trip review information. |
+| `trip_reviews`        | Trip review information.                                                                               |
 
 The ERD and schema scripts define the actual keys, constraints and relationships.
 
@@ -62,6 +99,7 @@ The ERD and schema scripts define the actual keys, constraints and relationships
 ├── 07_Dataset/         # Source CSV files
 └── README.md           # Project overview and setup guide
 ```
+````
 
 ## Getting started
 
@@ -154,4 +192,4 @@ For official submission requirements, consult the course project description and
 
 ---
 
-*Academic database project exploring ride-hailing driver earnings in South Africa.*
+_Academic database project exploring ride-hailing driver earnings in South Africa._
