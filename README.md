@@ -137,6 +137,21 @@ Run [`01_Databases/04_validation.sql`](01_Databases/04_validation.sql) to check 
 
 The file `01_Databases/03_load_data.sql` documents the use of the prepared backup. It does not itself import the CSV files. The CSV source data is retained in `07_Dataset/` for verification or rebuilding work when needed.
 
+## Results and Key Findings
+
+Summarise the main findings from the completed research questions here.
+
+| Research Question | Key finding                                                            |
+| ----------------- | ---------------------------------------------------------------------- |
+| RQ1               | Add a concise result supported by the SQL output.                      |
+| RQ2               | Add a concise result supported by the SQL output.                      |
+| RQ3               | Add a concise result supported by the SQL output.                      |
+| RQ4               | Add a concise result supported by the SQL output.                      |
+| RQ5               | Add a concise result supported by the SQL output.                      |
+| RQ6               | Add a concise result supported by the SQL output and fuel assumptions. |
+
+Avoid inserting figures until you have checked the latest query results and calculation assumptions.
+
 ## Method and interpretation
 
 The project uses relational joins, filters, grouped summaries and aggregate calculations. Depending on the query, it also uses common table expressions, ranking functions and calculated ratios.
